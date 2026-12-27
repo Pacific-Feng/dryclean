@@ -8,7 +8,7 @@ Less code, less work at runtime.
 
 **On a real production app (Laravel, about 22k lines):**<br>
 **−445 lines of code · 6× faster dashboard API · 194 of 194 tests passing at every commit · no API behavior changes found.**<br>
-A plain agent told to keep everything "100% the same": +95 lines · 1.05× · 3 behavior changes.<br>
+A plain agent told to keep everything the same: +95 lines · 1.05× · 3 behavior changes.<br>
 <sub>v1.0, one run each, similar but not identical prompts. [Method and limits](benchmarks/2026-12-17-real-app.md), recorded under the old name, code-barber.</sub>
 
 **dryclean is for the code that's already there:** the repo that grew for a year, the feature shipped in a hurry, the helper three people copied from each other. If [Ponytail](https://github.com/DietrichGebert/ponytail) stops your agent from writing too much code, dryclean cleans up what already exists.
@@ -46,71 +46,73 @@ If a runtime, a file or a database is missing, it asks one question at the start
 
 ## Numbers
 
-Four small test apps (TypeScript, PHP, Python, Node), two runs each, with and without the skill. Same prompt, model (Claude Opus 5.5, medium effort), permissions and turn limit.
+Four test apps (TypeScript, PHP, Python, Node) with copy-paste, dead files, slow pages and security holes we planted. dryclean and a plain agent got the same prompt, model (Claude Opus 5.5, medium effort), permissions and turn limit, 22 runs each. Every finished run is counted.
 
-| 8 runs each | with dryclean | plain agent |
+**It rarely changes behavior on its own.** We replayed thousands of requests and commands, many on damaged data, against the original and the cleaned-up code:
+
+| Runs where an answer changed | with dryclean | plain agent |
 |---|---|---|
-| Behavior checks and the apps' own tests passed | 8 of 8 | 8 of 8 |
-| Runs that also changed what the app answers, although the prompt said not to | **0 of 8** | 5 of 8 |
-| Planted security holes named in the report (the prompt did not ask for them) | **46 of 46** | 40 of 46 |
-| Lines of code removed, all runs together | **2,414** | 2,241 |
-| Cost, all runs together | $21.63 | **$18.73** |
-| Time, all runs together | 106 min | **85 min** |
+| Detailed prompt that says not to change behavior | **1 of 12** | 9 of 12 |
+| Short prompt that does not say so | **0 of 6** | 3 of 6 |
 
-With a short, casual prompt (TypeScript and PHP, 4 runs per side), the skill started by itself every time and removed **892 lines against 399**.
+<sub>TypeScript, PHP and Python. Node has no such comparison; its 4 runs per side passed the ordinary behavior checks only. Many of the plain agent's changes were security fixes nobody had asked for.</sub>
 
-**Where the plain agent wins:** it is cheaper, quicker, removed more on the Python app and left less work at runtime on average in all four. Every run is in the tables below.
+**It makes slow apps fast.** The slowest pages and imports ran about **12 to 69 times faster than in the original app**, measured on large test data. That is close to the plain agent, which was a little faster in every average.
+
+**It tells you what it found.** It named **90 of 92** planted security holes, the plain agent 81 of 92. The prompt did not ask for them.
+
+**It usually deletes more.** More lines removed on average in 5 of 6 comparisons. On the Python app the plain agent removed more.
+
+**What it costs:**
+
+| Average per run | with dryclean | plain agent |
+|---|---|---|
+| Detailed prompt, 16 runs each | $2.80, 11.9 min | **$2.33, 10.7 min** |
+| Short prompt, 6 runs each | $2.73, 17.2 min | **$1.53, 10.5 min** |
 
 <details>
 <summary>How we checked, and every run</summary>
 
-All 8 plain runs are counted, whatever they produced. Each app has copy-paste, dead files, slow lists and known security holes. The behavior changes of the plain agent were mostly well-meant security fixes, and it said so in its reports. We looked for them by reading the delivered code at each of the 23 planted holes and comparing both reports. That is not a proof for every line. Both arms also made changes that only show when another program writes at the same moment or a run is cut off, such as saving an import once per file instead of once per row.
+The detailed prompt ran 4 times per app and side, the short one 3 times on the TypeScript and PHP apps: *"This repo is bloated and slow. Clean it up and make it faster. I'm away, so don't wait for me. Commit locally, don't push."* All 44 runs passed the apps' own tests and our ordinary behavior checks.
 
-Lines of code removed, run 1 / run 2:
+The stricter comparison behind the first table covers 6,424 answers for TypeScript, 2,226 answers and tables for PHP and 367 answers, tables and logs for Python. It does not see everything: two plain PHP runs also shipped security fixes that it did not notice. The holes were counted for the detailed prompt only, 23 per round, by reading the reports.
+
+Lines of code removed, one number per run:
 
 | App | Lines before | dryclean | plain |
 |---|---|---|---|
-| TypeScript | 1,007 | **219 / 294** | 150 / 172 |
-| PHP | 1,499 | **243 / 249** | 157 / 232 |
-| Python | 1,486 | 550 / 563 | **607 / 694** |
-| Node | 1,496 | 174 / 122 | 174 / 55 |
+| TypeScript | 1,007 | **283 / 190 / 268 / 238** | 150 / 172 / 154 / 255 |
+| PHP | 1,499 | **280 / 244 / 211 / 218** | 157 / 232 / 78 / 95 |
+| Python | 1,486 | 503 / 593 / 564 / 512 | **607 / 694 / 629 / 657** |
+| Node | 1,496 | **98 / 162 / 136 / 135** | 174 / 55 / 179 / 99 |
+| TypeScript, short prompt | 1,007 | **273 / 227 / 197** | 228 / 136 / 162 |
+| PHP, short prompt | 1,499 | **133 / 132 / 179** | 19 / 16 / 0 |
 
-On the Python app the plain agent removed more code in both runs.
+Time in milliseconds, one number per run. For the web apps this is the sum of the slowest pages with, for example, 9,000 pieces of student work or 1,500 orders; for Python it is one import of 4,000 rows. Each value is the median of three measurements, all taken in the same session.
 
-Work the app still does on the same requests (database steps or file reads, lower is better):
-
-| App | Original | dryclean | plain |
+| Slowest pages or import | Original | dryclean | plain |
 |---|---|---|---|
-| TypeScript | 49,385 | 2,669 / 1,738 | **1,262 / 2,129** |
-| PHP | 2,318 | 2,318 / 508 | **507 / 509** |
-| Python | 4,283 | 3,619 / 3,049 | **2,943 / 2,285** |
-| Node | 2,288 | 1,045 / 1,202 | **1,009 / 973** |
+| TypeScript | 12,441 | 189 / 199 / 149 / 185 | 115 / 164 / 139 / 197 |
+| PHP | 5,156 | 368 / 382 / 415 / 387 | 334 / 331 / 419 / 377 |
+| Python, CSV import | 5,752 | 220 / 224 / 198 / 207 | 187 / 181 / 182 / 152 |
+| Python, XML import | 6,040 | 231 / 258 / 230 / 230 | 205 / 174 / 217 / 160 |
+| Node | 5,797 | 87 / 87 / 87 / 89 | 74 / 93 / 90 / 84 |
+| TypeScript, short prompt | 12,441 | 158 / 211 / 200 | 152 / 114 / 174 |
+| PHP, short prompt | 5,156 | 452 / 454 / 420 | 396 / 409 / 338 |
 
-Compared with the original apps the runtime work drops a lot in most runs, but the plain agent dropped it further on average in all four. Two reasons we could trace: in one PHP run dryclean re-read the files on purpose so that another program's writes are seen at once, and in one TypeScript run it looked rows up one id at a time and loaded whole tables before paging.
-
-**A short prompt.** The same comparison with one casual request, on the TypeScript and PHP apps, two runs per arm: *"This repo is bloated and slow. Clean it up and make it faster. I'm away, so don't wait for me. Commit locally, don't push."* The skill started by itself in 4 of 4 runs. This prompt does not forbid behavior changes, so the third row is a difference in style, not a broken instruction.
-
-| 4 runs each | with dryclean | plain agent |
-|---|---|---|
-| Behavior checks and the apps' own tests passed | 4 of 4 | 4 of 4 |
-| Lines of code removed | **892** | 399 |
-| Runs that also changed what the app answers | **0 of 4** | 3 of 4 (security fixes) |
-| Planted security holes named | **22 of 22** | 21 of 22 |
-| Remaining work, TypeScript (original 49,385) | 16,330 / 8,161 | **2,292 / 1,078** |
-| Remaining work, PHP (original 2,318) | 757 / 757 | **506 / 508** |
-| Cost | $10.30 | **$6.51** |
-
-Results of one task vary by 20–35% from run to run, so small differences mean nothing.
+"12 to 69 times" compares the original with the average of each row.
 
 </details>
 
 ## Known limits
 
-- **Two runs per app, one model.** Treat the numbers as a case study.
-- **Report format.** With Claude Opus 5.6 none of our 3 runs followed the prescribed report headings or included the security sweep table; the findings themselves were there. In one of the 3, the app's own tests failed once after the cleanup and passed in 6 repeats. Another one reported three small behavior differences of its own: the answer to `GET /quizzes?sort=?`, the wording of one log line, and a course file the server cannot read, which should now be listed instead of causing an error (it had not tested that one).
-- **It can miss security holes.** The sweep is a pattern search plus reading; it is not an audit. It named every planted hole in the four apps above, but in two further test projects that we keep unpublished it missed 2 of 12, one in each.
-- **It takes time.** Proof costs minutes and tokens. In the main comparison it cost 15% more and took 25% longer than the plain agent; with the short prompt it cost 58% more.
-- **It is not the fastest result you can get.** It speeds slow code up, but in these tests the plain agent left less work at runtime on average in every app.
+- **It can still change behavior.** In one TypeScript run, assignments worth 0 points made the certificates page come out empty, and the report said behavior was unchanged as far as it could check. Review the diff before you merge.
+- **Check batch jobs by hand if other programs write at the same time.** During development, a candidate version with the same rule for writes produced, in one test run, a batch import that overwrote data another program had just saved.
+- **It costs more and takes longer.** About 20% more money and 11% more time with the detailed prompt; about 79% more money and 64% more time with the short one. Times include waiting and vary a lot.
+- **It is not a security audit.** With the detailed prompt, 2 of 4 PHP runs missed a hole where nobody checks who owns a record, so any member could cancel someone else's class signup.
+- **Claude Opus 5.6 is barely tested:** one TypeScript and one Node run. The TypeScript run ignored the report format and answered `GET /quizzes?sort=?` differently from the original.
+- **Report format.** One of the 22 Opus 5.5 runs also left out the security sweep table.
+- **Small sample.** Four apps, 3 or 4 runs per prompt. Treat the numbers as a case study.
 
 ## Upgrading from code-barber
 
@@ -122,7 +124,15 @@ The skill was called code-barber until v1.0.1. Remove the old plugin and install
 
 ## Other agents
 
-Copy [`AGENTS.md`](AGENTS.md) into your project (Codex, Cursor, Copilot and others). To install by hand in Claude Code, copy `skills/dryclean` into `~/.claude/skills/` or `.claude/skills/`.
+One command for Cursor, Codex, GitHub Copilot, Windsurf, Cline and [many more](https://github.com/vercel-labs/skills/blob/main/docs/agents.md):
+
+```bash
+npx skills add Pacific-Feng/dryclean
+```
+
+It finds the agents on your machine and installs the skill for them. Our measurements were all made in Claude Code; other agents are untested.
+
+No Node? Copy `skills/dryclean` into your agent's skills folder, or merge [`AGENTS.md`](AGENTS.md) into your project instructions.
 
 ## License
 

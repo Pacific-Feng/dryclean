@@ -12,7 +12,7 @@ Capture at the closest boundary that covers the code you will change:
 | UI component | Rendered HTML (or DOM serialization) in each relevant state: empty, loading, normal, error, every mode or variant, narrow and wide viewport if the layout differs |
 | HTTP endpoint | Status code, headers that matter, and the JSON body for representative requests, including error cases |
 | CLI / script | stdout, stderr and exit code for representative arguments |
-| Database-facing code | The rows written (or the SQL issued) for representative calls, against a disposable test database |
+| Database-facing code | The rows finally stored, in order, for representative calls, against a disposable test database |
 | Build output | The bundle or artifact listing, or a hash of output files that should not change |
 
 ## Edge inputs to include
