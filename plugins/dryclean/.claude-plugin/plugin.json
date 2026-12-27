@@ -7,6 +7,7 @@
   "homepage": "https://github.com/Pacific-Feng/dryclean",
   "repository": "https://github.com/Pacific-Feng/dryclean",
   "documentationUrl": "https://github.com/Pacific-Feng/dryclean#readme",
+  "privacyPolicyUrl": "https://github.com/Pacific-Feng/dryclean/blob/main/plugins/dryclean/PRIVACY.md",
   "supportUrl": "https://github.com/Pacific-Feng/dryclean/issues",
   "license": "MIT",
   "keywords": ["refactoring", "dead-code", "deduplication", "cleanup", "skills"]
