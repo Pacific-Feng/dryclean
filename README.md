@@ -10,7 +10,7 @@ But they are not quite the same:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/spot-the-difference-dark.svg">
-  <img src="assets/spot-the-difference-light.svg" width="788" alt="Before: 6 files, 596 lines. Five handler files look alike, but orders allow 100 per page, products let editors create, invoices have a formula guard, and refunds have no id check. After: 1 file, 147 lines, with each of those differences in one table. 40,998 requests, old against new: byte-identical answers.">
+  <img src="assets/spot-the-difference-light.svg" width="788" alt="Before: 6 files, 596 lines (5 handlers and router.js). The handler files look alike, but orders allow 100 per page, products let editors create, invoices have a formula guard, and refunds have no id check. After: 1 file, 147 lines, with each of those differences in one table. 40,998 requests, old against new: byte-identical answers.">
 </picture>
 
 **The copy marked in red lets anyone read the API key.** `GET /refunds/..%2Fsecrets` returns it, without signing in.
@@ -21,7 +21,7 @@ One prompt, 11 minutes, $1.03. <sub>One v2.0.0 run on [our test repo](evals/dryc
 
 ## Install
 
-It's free. In Claude Code:
+It's a free skill. In Claude Code:
 
 ```
 /plugin marketplace add Pacific-Feng/dryclean
@@ -145,7 +145,9 @@ If you are cleaning up a throwaway script, just ask your agent. If other people 
 
 ## When it goes wrong
 
-We publish our failures too. [In the one run out of 12](examples/where-dryclean-got-it-wrong.md), a rewritten condition emptied a certificates page for assignments worth 0 points, and the report didn't notice. **Review the diff before you merge**, as you would for a colleague.
+We publish our failures too. [In the one run out of 12](examples/where-dryclean-got-it-wrong.md), a rewritten condition emptied a certificates page for assignments worth 0 points, and the report didn't notice.
+
+The real rate may be higher than 1 in 12. After v2.1.0 we tested two small changes to the skill, and 3 of those 11 compared runs changed an answer on unusual data. [We released neither](benchmarks/v2.1.0.md#two-changes-we-did-not-release). **Review the diff before you merge**, as you would for a colleague.
 
 <details>
 <summary>All known limits</summary>

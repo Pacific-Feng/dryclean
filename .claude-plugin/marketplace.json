@@ -1,5 +1,6 @@
 {
   "name": "dryclean",
+  "description": "dryclean, a skill that cleans up the code you already have. Deletes more, doesn't change behavior without asking.",
   "owner": { "name": "Pacific-Feng" },
   "plugins": [
     {
