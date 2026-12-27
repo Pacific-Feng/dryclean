@@ -168,7 +168,7 @@ Found a case where dryclean changed behavior without asking? Please [open an iss
 
 `npx skills add` finds the agents on your machine, including Cursor, Codex, Gemini CLI, GitHub Copilot, Windsurf, Cline and [many more](https://github.com/vercel-labs/skills/blob/main/docs/agents.md). With `-g` it installs for all your projects, without it only for the current one.
 
-No Node? Copy `skills/dryclean` into your agent's skills folder, or load [`AGENTS.md`](AGENTS.md) for a cleanup session.
+No Node? Copy `plugins/dryclean/skills/dryclean` into your agent's skills folder, or load [`AGENTS.md`](AGENTS.md) for a cleanup session.
 
 Upgrading from code-barber (v1.0.1 or older)? Remove it with `/plugin uninstall code-barber@code-barber`, then install dryclean. If [Ponytail](https://github.com/DietrichGebert/ponytail) stops your agent from writing too much code, dryclean cleans up what is already there.
 

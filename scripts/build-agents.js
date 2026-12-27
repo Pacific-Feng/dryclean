@@ -1,10 +1,10 @@
-// Regenerates AGENTS.md (for agents without skill support) from skills/dryclean/SKILL.md.
+// Regenerates AGENTS.md (for agents without skill support) from plugins/dryclean/skills/dryclean/SKILL.md.
 // Run after every SKILL.md, references/traps.md, references/isolation.md or references/parallel-zones.md change: node scripts/build-agents.js
 const fs = require('fs');
 const path = require('path');
 
 const root = path.join(__dirname, '..');
-const read = (p) => fs.readFileSync(path.join(root, 'skills/dryclean', p), 'utf8').replace(/\r\n/g, '\n');
+const read = (p) => fs.readFileSync(path.join(root, 'plugins/dryclean/skills/dryclean', p), 'utf8').replace(/\r\n/g, '\n');
 let text = read('SKILL.md')
     .replace(/^---[\s\S]*?---\n\n/, '')
     .replace(/`references\/traps\.md`/g, 'Traps (below)')

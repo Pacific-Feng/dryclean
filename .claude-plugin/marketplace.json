@@ -5,8 +5,8 @@
   "plugins": [
     {
       "name": "dryclean",
-      "source": "./",
-      "description": "Trims the code you already have without changing what it does: verified, revertible batches, behavior and security kept."
+      "source": "./plugins/dryclean",
+      "description": "Cleans up the code you already have. Deletes more, doesn't change behavior without asking."
     }
   ]
 }
