@@ -1,8 +1,13 @@
 {
   "name": "dryclean",
+  "displayName": "dryclean",
   "version": "2.1.0",
   "description": "Cleans up the code you already have. Deletes more, doesn't change behavior without asking.",
-  "author": { "name": "Pacific-Feng" },
+  "author": { "name": "Pacific-Feng", "url": "https://github.com/Pacific-Feng" },
+  "homepage": "https://github.com/Pacific-Feng/dryclean",
+  "repository": "https://github.com/Pacific-Feng/dryclean",
+  "documentationUrl": "https://github.com/Pacific-Feng/dryclean#readme",
+  "supportUrl": "https://github.com/Pacific-Feng/dryclean/issues",
   "license": "MIT",
   "keywords": ["refactoring", "dead-code", "deduplication", "cleanup", "skills"]
 }
