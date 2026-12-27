@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="500" viewBox="0 0 560 500" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title id="t">Before and after: 6 files, 596 lines become 1 file, 147 lines</title><desc id="d">Five copied API handlers differ in three ways: orders allow 100 rows per page, editors may only create products, invoices guard against formulas. After the cleanup the differences are entries in one table. 40,998 requests replayed, byte-identical. 2 security holes reported, not changed.</desc>
+<rect width="560" height="500" rx="10" fill="#ffffff"/>
+<text x="12" y="34" font-size="20" font-weight="600" fill="#59636e" text-anchor="start">Before</text>
+<text x="376" y="34" font-size="20" font-weight="600" fill="#59636e" text-anchor="start">After</text>
+<text x="12" y="72" font-size="30" font-weight="700" fill="#1f2328" text-anchor="start">6 files</text>
+<text x="12" y="102" font-size="22" font-weight="400" fill="#1f2328" text-anchor="start">596 lines</text>
+<text x="376" y="72" font-size="30" font-weight="700" fill="#1f2328" text-anchor="start">1 file</text>
+<text x="376" y="102" font-size="22" font-weight="400" fill="#1f2328" text-anchor="start">147 lines (−75%)</text>
+<rect x="20" y="126" width="168" height="74" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="16" y="122" width="168" height="74" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="12" y="122" width="168" height="74" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="12" y="132" width="5" height="54" rx="2" fill="#2a78d6"/>
+<text x="25" y="153" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start">orders</text>
+<text x="25" y="180" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start">100 per page</text>
+<rect x="20" y="218" width="168" height="74" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="16" y="214" width="168" height="74" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="12" y="214" width="168" height="74" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="12" y="224" width="5" height="54" rx="2" fill="#b45309"/>
+<text x="25" y="245" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start">products</text>
+<text x="25" y="272" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start">editor: create only</text>
+<rect x="20" y="310" width="168" height="74" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="16" y="306" width="168" height="74" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="12" y="306" width="168" height="74" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="12" y="316" width="5" height="54" rx="2" fill="#1a7f37"/>
+<text x="25" y="337" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start">invoices</text>
+<text x="25" y="364" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start">formula guard</text>
+<rect x="376" y="122" width="172" height="258" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="389" y="150" font-size="18" font-weight="400" fill="#59636e" text-anchor="start">one table</text>
+<line x1="376" x2="548" y1="162" y2="162" stroke="#d1d9e0"/>
+<rect x="376" y="171" width="5" height="54" rx="2" fill="#2a78d6"/>
+<text x="389" y="193" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start">orders</text>
+<text x="389" y="219" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start">100 per page</text>
+<line x1="376" x2="548" y1="234" y2="234" stroke="#d1d9e0"/>
+<rect x="376" y="243" width="5" height="54" rx="2" fill="#b45309"/>
+<text x="389" y="265" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start">products</text>
+<text x="389" y="291" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start">editor: create only</text>
+<line x1="376" x2="548" y1="306" y2="306" stroke="#d1d9e0"/>
+<rect x="376" y="315" width="5" height="54" rx="2" fill="#1a7f37"/>
+<text x="389" y="337" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start">invoices</text>
+<text x="389" y="363" font-size="18" font-weight="400" fill="#1f2328" text-anchor="start">formula guard</text>
+<text x="282" y="196" font-size="30" font-weight="700" fill="#1f2328" text-anchor="middle">40,998</text>
+<text x="282" y="224" font-size="20" font-weight="400" fill="#1f2328" text-anchor="middle">requests replayed</text>
+<path d="M204 250H358M346 240l14 10l-14 10" fill="none" stroke="#59636e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="282" y="290" font-size="22" font-weight="600" fill="#1f2328" text-anchor="middle">byte-identical</text>
+<rect x="12" y="416" width="536" height="68" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="280" y="458" font-size="22" font-weight="600" fill="#1f2328" text-anchor="middle">2 security holes reported, not changed</text>
+</svg>
