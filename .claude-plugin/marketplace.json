@@ -1,12 +1,12 @@
 {
   "name": "dryclean",
-  "description": "dryclean, a skill that cleans up the code you already have. Deletes more, doesn't change behavior without asking.",
+  "description": "dryclean, a skill that cleans up the code you already have. Doesn't change behavior without asking.",
   "owner": { "name": "Pacific-Feng" },
   "plugins": [
     {
       "name": "dryclean",
       "source": "./plugins/dryclean",
-      "description": "Cleans up the code you already have. Deletes more, doesn't change behavior without asking."
+      "description": "Cleans up the code you already have: no more copies, needless layers or slow repeated work. Doesn't change behavior without asking."
     }
   ]
 }

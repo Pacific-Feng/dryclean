@@ -1,8 +1,8 @@
 {
   "name": "dryclean",
   "displayName": "dryclean",
-  "version": "2.1.0",
-  "description": "Cleans up the code you already have. Deletes more, doesn't change behavior without asking.",
+  "version": "3.0.0",
+  "description": "Cleans up the code you already have: no more copies, needless layers or slow repeated work. Doesn't change behavior without asking.",
   "author": { "name": "Pacific-Feng", "url": "https://github.com/Pacific-Feng" },
   "homepage": "https://github.com/Pacific-Feng/dryclean",
   "repository": "https://github.com/Pacific-Feng/dryclean",
