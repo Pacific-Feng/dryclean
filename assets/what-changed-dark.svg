@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 638 236" width="638" height="236" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="0" y="22" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start">TypeScript</text>
+<text x="216" y="22" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start">PHP</text>
+<text x="432" y="22" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start">Python</text>
+<rect x="0" y="36" width="44" height="44" rx="6" fill="#da3633"/>
+<path d="M13.0 49.0L31.0 67.0M31.0 49.0L13.0 67.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="36" width="44" height="44" rx="6" fill="#da3633"/>
+<path d="M63.0 49.0L81.0 67.0M81.0 49.0L63.0 67.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="100" y="36" width="44" height="44" rx="6" fill="#da3633"/>
+<path d="M113.0 49.0L131.0 67.0M131.0 49.0L113.0 67.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="150" y="36" width="44" height="44" rx="6" fill="#da3633"/>
+<path d="M163.0 49.0L181.0 67.0M181.0 49.0L163.0 67.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="216" y="36" width="44" height="44" rx="6" fill="#da3633"/>
+<path d="M229.0 49.0L247.0 67.0M247.0 49.0L229.0 67.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="266" y="36" width="44" height="44" rx="6" fill="#262c36"/>
+<path d="M279.0 59.0L285.0 65.0L297.0 52.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="316" y="36" width="44" height="44" rx="6" fill="#262c36"/>
+<path d="M329.0 59.0L335.0 65.0L347.0 52.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="366" y="36" width="44" height="44" rx="6" fill="#262c36"/>
+<path d="M379.0 59.0L385.0 65.0L397.0 52.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="432" y="36" width="44" height="44" rx="6" fill="#da3633"/>
+<path d="M445.0 49.0L463.0 67.0M463.0 49.0L445.0 67.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="482" y="36" width="44" height="44" rx="6" fill="#da3633"/>
+<path d="M495.0 49.0L513.0 67.0M513.0 49.0L495.0 67.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="532" y="36" width="44" height="44" rx="6" fill="#da3633"/>
+<path d="M545.0 49.0L563.0 67.0M563.0 49.0L545.0 67.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="582" y="36" width="44" height="44" rx="6" fill="#da3633"/>
+<path d="M595.0 49.0L613.0 67.0M613.0 49.0L595.0 67.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="108" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="start">Just asking Claude</text>
+<text x="626" y="108" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="end">9 of 12 changed the app’s answers</text>
+<rect x="0" y="142" width="44" height="44" rx="6" fill="#262c36"/>
+<path d="M13.0 165.0L19.0 171.0L31.0 158.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="142" width="44" height="44" rx="6" fill="#da3633"/>
+<path d="M63.0 155.0L81.0 173.0M81.0 155.0L63.0 173.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="100" y="142" width="44" height="44" rx="6" fill="#262c36"/>
+<path d="M113.0 165.0L119.0 171.0L131.0 158.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="150" y="142" width="44" height="44" rx="6" fill="#262c36"/>
+<path d="M163.0 165.0L169.0 171.0L181.0 158.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="216" y="142" width="44" height="44" rx="6" fill="#262c36"/>
+<path d="M229.0 165.0L235.0 171.0L247.0 158.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="266" y="142" width="44" height="44" rx="6" fill="#262c36"/>
+<path d="M279.0 165.0L285.0 171.0L297.0 158.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="316" y="142" width="44" height="44" rx="6" fill="#262c36"/>
+<path d="M329.0 165.0L335.0 171.0L347.0 158.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="366" y="142" width="44" height="44" rx="6" fill="#262c36"/>
+<path d="M379.0 165.0L385.0 171.0L397.0 158.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="432" y="142" width="44" height="44" rx="6" fill="#262c36"/>
+<path d="M445.0 165.0L451.0 171.0L463.0 158.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="482" y="142" width="44" height="44" rx="6" fill="#262c36"/>
+<path d="M495.0 165.0L501.0 171.0L513.0 158.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="532" y="142" width="44" height="44" rx="6" fill="#262c36"/>
+<path d="M545.0 165.0L551.0 171.0L563.0 158.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="582" y="142" width="44" height="44" rx="6" fill="#262c36"/>
+<path d="M595.0 165.0L601.0 171.0L613.0 158.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="214" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="start">With dryclean</text>
+<text x="626" y="214" font-size="20" font-weight="400" fill="#f0f6fc" text-anchor="end">1 of 12 changed the app’s answers</text>
+</svg>

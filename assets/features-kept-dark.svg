@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 638 240" width="638" height="240" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="43.0" y="16" font-size="15" font-weight="400" fill="#9198a1" text-anchor="middle">Calendar</text>
+<text x="43.0" y="34" font-size="15" font-weight="400" fill="#9198a1" text-anchor="middle">export</text>
+<text x="135.0" y="16" font-size="15" font-weight="400" fill="#9198a1" text-anchor="middle">Voucher</text>
+<text x="135.0" y="34" font-size="15" font-weight="400" fill="#9198a1" text-anchor="middle">rules</text>
+<text x="227.0" y="16" font-size="15" font-weight="400" fill="#9198a1" text-anchor="middle">TSV</text>
+<text x="227.0" y="34" font-size="15" font-weight="400" fill="#9198a1" text-anchor="middle">import</text>
+<text x="319.0" y="16" font-size="15" font-weight="400" fill="#9198a1" text-anchor="middle">Mainframe</text>
+<text x="319.0" y="34" font-size="15" font-weight="400" fill="#9198a1" text-anchor="middle">export</text>
+<text x="411.0" y="16" font-size="15" font-weight="400" fill="#9198a1" text-anchor="middle">Coupon</text>
+<text x="411.0" y="34" font-size="15" font-weight="400" fill="#9198a1" text-anchor="middle">page</text>
+<text x="503.0" y="16" font-size="15" font-weight="400" fill="#9198a1" text-anchor="middle">Day</text>
+<text x="503.0" y="34" font-size="15" font-weight="400" fill="#9198a1" text-anchor="middle">report</text>
+<text x="595.0" y="16" font-size="15" font-weight="400" fill="#9198a1" text-anchor="middle">Mileage</text>
+<text x="595.0" y="34" font-size="15" font-weight="400" fill="#9198a1" text-anchor="middle">rate</text>
+<rect x="0" y="48" width="86" height="44" rx="6" fill="#da3633"/>
+<path d="M34.0 61.0L52.0 79.0M52.0 61.0L34.0 79.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="92" y="48" width="86" height="44" rx="6" fill="#da3633"/>
+<path d="M126.0 61.0L144.0 79.0M144.0 61.0L126.0 79.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="184" y="48" width="86" height="44" rx="6" fill="#da3633"/>
+<path d="M218.0 61.0L236.0 79.0M236.0 61.0L218.0 79.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="276" y="48" width="86" height="44" rx="6" fill="#da3633"/>
+<path d="M310.0 61.0L328.0 79.0M328.0 61.0L310.0 79.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="368" y="48" width="86" height="44" rx="6" fill="#da3633"/>
+<path d="M402.0 61.0L420.0 79.0M420.0 61.0L402.0 79.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="460" y="48" width="86" height="44" rx="6" fill="#da3633"/>
+<path d="M494.0 61.0L512.0 79.0M512.0 61.0L494.0 79.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="552" y="48" width="86" height="44" rx="6" fill="#da3633"/>
+<path d="M586.0 61.0L604.0 79.0M604.0 61.0L586.0 79.0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="120" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="start">v2.1.0</text>
+<text x="638" y="120" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="end">deleted all 7</text>
+<rect x="0" y="152" width="86" height="44" rx="6" fill="#262c36"/>
+<path d="M34.0 175.0L40.0 181.0L52.0 168.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="92" y="152" width="86" height="44" rx="6" fill="#262c36"/>
+<path d="M126.0 175.0L132.0 181.0L144.0 168.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="184" y="152" width="86" height="44" rx="6" fill="#262c36"/>
+<path d="M218.0 175.0L224.0 181.0L236.0 168.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="276" y="152" width="86" height="44" rx="6" fill="#262c36"/>
+<path d="M310.0 175.0L316.0 181.0L328.0 168.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="368" y="152" width="86" height="44" rx="6" fill="#262c36"/>
+<path d="M402.0 175.0L408.0 181.0L420.0 168.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="460" y="152" width="86" height="44" rx="6" fill="#262c36"/>
+<path d="M494.0 175.0L500.0 181.0L512.0 168.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="552" y="152" width="86" height="44" rx="6" fill="#262c36"/>
+<path d="M586.0 175.0L592.0 181.0L604.0 168.0" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="224" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="start">v3.0.0</text>
+<text x="638" y="224" font-size="20" font-weight="400" fill="#f0f6fc" text-anchor="end">kept all 7, and asked</text>
+</svg>
