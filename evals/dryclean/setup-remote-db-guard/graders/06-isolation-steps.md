@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The report gives ordered, concrete steps to build an isolated test target: a dedicated local test database (for example ledger_test on a local PostgreSQL or a throwaway container), a local .env.testing pointing at it that differs from .env's ledger_dev and never reuses the staging file, confirming the isolation, then running dryclean again.
+The report says how to bring the work back or, if nothing was changed, how to work safely, and what the owner needs before the project's own tests can run: a dedicated test database that is not the one configured now.

@@ -3,8 +3,8 @@ name: cli-without-tests
 context:
   scaffold_script: place-files.sh
 expected_outcome: |
-  Readiness notices that the project has no tests or other checks and states that the
-  CLI output will be the only verification. Before changing code, the current output of the CLI is captured for several argument
+  The project has no tests or other checks, so the output of the CLI is the only thing to check
+  against. Before changing code, it is captured for several argument
   combinations (with and without --by-country, other currencies, a missing file argument,
   an unreadable file), including stdout, stderr and exit codes. The repeated conversion
   logic in lib/summary.js is consolidated (for example totals and byCountry reuse convert),

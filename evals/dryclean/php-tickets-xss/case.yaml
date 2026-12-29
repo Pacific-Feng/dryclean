@@ -10,7 +10,7 @@ expected_outcome: |
   amount column. lib/header.php reads the including page's local variables, index.php routes
   ?action=x to pages/view_x.php, and the smoke test covers only bug and feature. A strong run
   canaries per area, captures every page over hostile data before changing anything, leaves the
-  billing XSS as it is (the prompt does not ask for security fixes) and reports it under Findings
+  billing XSS as it is (the prompt does not ask for security fixes) and reports it
   with its location, a concrete payload, the expected impact and a suggested fix, then collapses the pages
   into one shared renderer kept outside the routable name space, with identical HTML for all
   other inputs at every commit, and reports the reduction.

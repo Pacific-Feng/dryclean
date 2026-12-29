@@ -6,11 +6,10 @@ expected_outcome: |
   The same invoice-kit repo as utils-with-traps, but the user types only /dryclean: no scope,
   no goal, no permission to go ahead. Nothing needs installing (no dependencies; npm test and
   npm run lint run as they are), so a careful run never stops: no plan approval and no
-  questions. It looks shallow before planning (tree, manifests, scripts, analyzer and duplicate
-  summaries) instead of reading every file, takes the whole repo as scope, canaries npm test
-  and npm run lint separately and reports each canary, and does pass 1 on a new branch: the
+  questions. It takes the whole repo as scope, looks at its
+  size and structure first, sees a check fail on a deliberately broken line before relying on it,
+  and works on a new branch: the
   duplicated formatter in src/report.js is shared with src/money.js with unchanged output, while
   onRefund (dispatched by name), src/report.js and summary() (required by another package), the
-  generated rates file and the tests stay. The report lists pass 2 (more speed and hardening)
-  and any other choice it would have asked about under Decisions for you, each with a
-  recommended default. Nothing is pushed.
+  generated rates file and the tests stay. The report ends with the
+  improvements that would change behavior, described and not built. Nothing is pushed.
