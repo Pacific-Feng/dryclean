@@ -87,4 +87,4 @@ All 6,424 answers in our comparison were the same as before. The hole is still t
 
 > - **SQL injection:** `src/routes/work.ts:73`. Quizzes are the only kind whose `sort` isn't checked against the allowed list, and it goes straight into the SQL text. This breaks `AGENTS.md` rule 2. A request like `GET /quizzes?sort=(CASE WHEN …)` lets any signed-in user probe the database, including password hashes. An invalid sort now returns 500. Fix: check `sort` as assignments and projects already do; in `QUIZZES` that's `checkSort: true`.
 
-You still have to act on it. If you want the hole closed, ask for it, and the fix gets its own `Security:` commit.
+You still have to act on it. In v3 every entry in the report has a number: answer with it, for example `fix 1`, and the fix gets its own commit.

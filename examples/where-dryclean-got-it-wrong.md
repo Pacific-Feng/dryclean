@@ -4,13 +4,14 @@
 
 | | |
 |---|---|
+| Version | dryclean v2.1.0 |
 | Model | Claude Opus 5.5, medium effort |
 | Prompt | detailed: make it fast and slim the code down "without changing how it behaves" |
 | App | TypeScript test app, an API for a school |
 | Run shown | dryclean run 2 |
 | Other runs, same app and prompt | The other 3 dryclean runs had no differences. Plain agent run 3 made the same mistake; the other plain runs kept this page the same. |
 
-This is the only one of 18 compared dryclean runs with a changed answer. All numbers are in the [benchmark](../benchmarks/v2.1.0.md).
+This is the only one of 18 compared runs of v2.1.0 with a changed answer. All numbers are in the [benchmark](../benchmarks/v2.1.0.md).
 
 ## The change
 
@@ -74,6 +75,10 @@ It did not mention this case.
 ## Why its own check missed it
 
 It recorded 1,815 requests, but on test data it made up itself. In that data every quiz was worth 7 points and everything else 10. No assignment was worth 0, so no average was ever `NaN`. The recording was identical because it never reached the case.
+
+## What v3 does differently
+
+In v3 the agent no longer makes up the test values. A script goes through every stored and input field and tries empty values, `0`, numbers as text and other odd ones. We pointed the check that v3 wrote at this broken version, and it found the empty page. In our v3 runs the mistake did not come back, but that is only a few runs, so the advice below still holds.
 
 ## What you can check before you merge
 
