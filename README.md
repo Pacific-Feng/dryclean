@@ -113,6 +113,28 @@ If nothing is missing and everything is committed, it asks nothing and starts on
 
 It works on a new local branch (or in a separate copy outside the folder if you have unsaved edits or an auto-upload/deploy hook), checks what tests connect to before running them so nothing live is edited, tested, or written to, and never pushes or merges.
 
+## After it finishes: take it over, then clean up
+
+Until you take the result over, your main branch (or your original folder, if dryclean worked in a copy) stays unchanged, also after `fix 1 2`. So pick your fixes first, read the report and the changes, and then take everything over in one go.
+
+How you do that depends on where dryclean worked. The report says which one it was, and gives the exact names and paths.
+
+| | On a new branch | In a separate copy |
+|---|---|---|
+| **When** | Everything was committed, and nothing uploads or deploys by itself | No git, uncommitted changes, or an automatic upload or deploy |
+| **Take it over** | `git switch main`<br>`git merge --no-ff --no-edit dryclean` | Run the apply command from the report, for example:<br>`node ../dryclean-apply/apply.js`<br>It saves a backup first. If you have edited the same places meanwhile, it stops and changes nothing. |
+| **Take it back out** | Before the merge: just don't merge.<br>Right after it: `git revert --no-edit -m 1 HEAD` | Run the undo command from the report, for example:<br>`node ../dryclean-apply/undo.js`<br>Your later edits stay. |
+
+dryclean writes the apply and undo commands for your project, so their names and paths can differ. Copy them from the report.
+
+If saving in your project uploads or deploys something, taking the result over can put it live.
+
+**Then clean up.** dryclean keeps its files, so that it can check further fixes. Once your app runs well and you want no more fixes, delete:
+
+1. **The test tools:** the scripts, the saved answers, and what it downloaded. This is usually the biggest part, about 1 GB for the app below. The report says where they are.
+2. **The branch** (`git branch -d dryclean`) **or the separate copy.**
+3. **The report and the folder with the apply and undo commands.** Delete these last: the backup is in there, and without them you cannot undo with one command.
+
 ## On a real app with 23,000 lines
 
 A private web app: Node.js with MySQL, plain JavaScript pages, and one small test script. We typed `/dryclean` and answered its one message.
