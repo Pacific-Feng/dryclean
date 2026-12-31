@@ -43,14 +43,14 @@ A small shop API had one file for each list: users, orders, products, invoices a
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/spot-the-difference-dark.svg">
-  <img src="assets/spot-the-difference-light.svg" width="788" alt="Before: 6 files, 596 lines (5 handlers and router.js). The handler files look alike, but orders allow 100 per page, products let editors create, invoices have a formula guard, and refunds have no id check. After dryclean: 1 file, 147 lines, with each of those differences in one table. 40,998 requests, old against new: byte-identical answers. The hole in refunds was there before; it is kept as it was and reported with its fix.">
+  <img src="assets/spot-the-difference-light.svg" width="788" alt="Before: 6 files, 596 lines (5 handlers and router.js). The handler files look alike, but orders allow 100 per page, products let editors create, invoices have a formula guard, and refunds have no id check. After dryclean: 2 files, 143 lines (handlers.js and router.js), with each of those differences in one table. 53,504 requests, old against new: byte-identical answers. The hole in refunds was there before; it is kept as it was and reported with its fix.">
 </picture>
 
-- **No rule got lost.** Six files became one file with a table: one row per list, and in it what is special about that list. To add a sixth list, you add a row.
-- **The app answers the same.** 40,998 requests to the old and the new code gave the same answers, byte for byte.
-- **The hole is still there, on purpose.** `GET /refunds/..%2Fsecrets` gives anyone the API key. Closing it changes what the app answers, and that is your decision. So dryclean leaves it, puts it at the top of its report, and says how to close it: delete `idUnchecked: true`.
+- **No rule got lost.** The five copies became one file with a table: one row per list, and in it what is special about that list. To add a sixth list, you add a row.
+- **The app answers the same.** We sent 53,504 requests to the old and the new code, and both gave the same answers, byte for byte.
+- **The hole is still there, on purpose.** `GET /refunds/..%2Fsecrets` gives anyone the API key. Closing it changes what the app answers, and that is your decision. So dryclean leaves it, puts it at the top of its report, and says how to close it: delete `{ checkId: false }`.
 
-<sub>One run with v2.0.0, 11 minutes, $1.03. We checked v3 on it with 53,504 requests: no difference. The project is [in this repo](evals/dryclean/bloated-api-security), so you can try it yourself.</sub>
+<sub>One run with v3, 12 minutes, $0.62. It used the wording just before the release; the rules for changing code are the same. The project is [in this repo](evals/dryclean/bloated-api-security), so you can try it yourself.</sub>
 
 ## What a run feels like
 
