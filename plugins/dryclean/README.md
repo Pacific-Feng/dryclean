@@ -26,6 +26,7 @@ Type `/dryclean`, or ask in your own words:
 1. **Asks at most once, up front.** If an isolated copy, database version, or missing dependency needs your choice, it sends one short message before editing anything.
 2. **Works unattended in rounds.** It breaks one line on purpose first to make sure your tests actually fail, runs a temporary script with odd values (`0`, `null`, wrong types, punctuation) against old and new copies, and commits locally (or works in an outside copy if you have unsaved edits or auto-deploy hooks). It tells Claude to check what tests connect to so nothing live is changed, and never to push or merge.
 3. **Leaves product and security decisions to you.** Security holes, improvements that would change an answer, and unwired features are numbered at the end. Answer with the numbers you want fixed, for example `fix 1 2`, and each one gets its own commit.
+4. **You take the result over.** Merge the branch, or run the apply command from the report if it worked in a separate copy. Your main branch or original folder is unchanged until then. When everything runs well, delete the branch or copy, the test tools and the report. [Step by step](https://github.com/Pacific-Feng/dryclean#after-it-finishes-take-it-over-then-clean-up)
 
 The plugin is one Markdown file (`SKILL.md`). It runs no servers and sends no telemetry.
 
